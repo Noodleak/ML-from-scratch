@@ -47,13 +47,13 @@ if __name__ == '__main__':
     plt.ylabel('y')
     plt.title('linear regression (gradient descent)')
     plt.legend()
-    plt.savefig('linear_regression.png')
+    plt.savefig('ml_from_scratch/images/linear_regression.png')
     plt.show()
 
     plt.plot(model.losses)
     plt.xlabel('iteration')
     plt.ylabel('MSE')
     plt.title('loss histoy')
-    plt.savefig('linear_regression_loss.png')
+    plt.savefig('ml_from_scratch/images/linear_regression_loss.png')
     plt.show()
     
